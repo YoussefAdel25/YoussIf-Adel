@@ -1,8 +1,8 @@
-# 👨‍💻 Youssef Adel - Backend Developer (PHP / Laravel)
+# 👨‍💻 Youssef Adel - Full-Stack Developer (PHP / Laravel)
 
 📧 **Email:** [ayoussef843@gmail.com](mailto:ayoussef843@gmail.com)  
-📞 **Phone:** 01115873887  
-📍 **Location:** 17 St, Opera City, El-Sheikh Zayed, Egypt  
+📞 **Phone:** +20 100 437 4112  
+📍 **Location:** Giza, Egypt  
 🔗 **LinkedIn:** [linkedin.com/in/youssef-adel-b4b706234](https://linkedin.com/in/youssef-adel-b4b706234)  
 💻 **GitHub:** [github.com/YoussefAdel25](https://github.com/YoussefAdel25)
 
